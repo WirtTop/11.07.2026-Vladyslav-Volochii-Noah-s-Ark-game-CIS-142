@@ -1,8 +1,9 @@
 Extra features added:
-1. Added a save game feature amd load game feature
+1. Added a save game feature and load game feature
 2. Added a game rules option in the menu
 3. Added a feed all animals option
 4. mammals , birds and fish have different hunger levels(1 month = 3, 2, 1 hunger level decrease respectively)
 5. Added a maximum animal limit to prevent overpopulation
 6. Added a check for extinction of species to end the game if all animals of a species die
 7. Inventory check now shows the total number of animals and the maximum limit and their hunger levels
+8. Game is won after 36 succesfull month
